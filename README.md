@@ -1,4 +1,4 @@
-# ⚡ HDLBits & Verilog Practice
+# ⚡ HDLBits Verilog Practice
 
 A collection of my **Verilog HDL solutions, digital design practice, simulations, verification exercises, and coursework**.
 
